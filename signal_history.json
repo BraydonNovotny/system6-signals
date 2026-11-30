@@ -63671,5 +63671,104 @@
     "candidates": [],
     "taken": [],
     "rejected": []
+  },
+  "2026-11-30": {
+    "candidates": [
+      {
+        "symbol": "T",
+        "side": "long",
+        "qual": 1,
+        "entryPrice": 23.04,
+        "stopPrice": 22.75,
+        "barTime": 1796050800,
+        "patternTier": "base_4h_reclaim",
+        "tf": "30m",
+        "source": "CORE",
+        "rVsAdr": 0.675,
+        "volSurge": 1.41,
+        "sizeMult": 1
+      },
+      {
+        "symbol": "GEN",
+        "side": "short",
+        "entryPrice": 30.297,
+        "stopPrice": 30.9811,
+        "barTime": 1796050800,
+        "patternTier": "shelf_short",
+        "tf": "30m",
+        "source": "CORE",
+        "qual": null,
+        "shelfTouches": 5,
+        "sizeMult": 1
+      },
+      {
+        "symbol": "GEN",
+        "side": "long",
+        "entryPrice": 30.466,
+        "stopPrice": 29.7781,
+        "barTime": 1796050800,
+        "patternTier": "shelf_long",
+        "tf": "30m",
+        "source": "CORE",
+        "qual": null,
+        "shelfTouches": 5,
+        "sizeMult": 1
+      }
+    ],
+    "taken": [
+      {
+        "symbol": "T",
+        "side": "long",
+        "qual": 1,
+        "entryPrice": 23.04,
+        "stopPrice": 22.75,
+        "barTime": 1796050800,
+        "patternTier": "base_4h_reclaim",
+        "tf": "30m",
+        "source": "CORE",
+        "rVsAdr": 0.675,
+        "volSurge": 1.41,
+        "sizeMult": 1,
+        "resolved": false,
+        "rMultiple": null,
+        "liveR": -0.26,
+        "gapped": false
+      },
+      {
+        "symbol": "GEN",
+        "side": "long",
+        "entryPrice": 30.466,
+        "stopPrice": 29.7781,
+        "barTime": 1796050800,
+        "patternTier": "shelf_long",
+        "tf": "30m",
+        "source": "CORE",
+        "qual": null,
+        "shelfTouches": 5,
+        "sizeMult": 1,
+        "resolved": false,
+        "rMultiple": null,
+        "liveR": 0.26,
+        "gapped": false
+      },
+      {
+        "symbol": "GEN",
+        "side": "short",
+        "entryPrice": 30.297,
+        "stopPrice": 30.9811,
+        "barTime": 1796050800,
+        "patternTier": "shelf_short",
+        "tf": "30m",
+        "source": "CORE",
+        "qual": null,
+        "shelfTouches": 5,
+        "sizeMult": 1,
+        "resolved": false,
+        "rMultiple": null,
+        "liveR": -0.51,
+        "gapped": false
+      }
+    ],
+    "rejected": []
   }
 }
