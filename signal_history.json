@@ -63729,9 +63729,9 @@
         "rVsAdr": 0.675,
         "volSurge": 1.41,
         "sizeMult": 1,
-        "resolved": false,
-        "rMultiple": null,
-        "liveR": -0.26,
+        "resolved": true,
+        "rMultiple": 0.224,
+        "liveR": -0.48,
         "gapped": false
       },
       {
@@ -63746,9 +63746,9 @@
         "qual": null,
         "shelfTouches": 5,
         "sizeMult": 1,
-        "resolved": false,
-        "rMultiple": null,
-        "liveR": 0.26,
+        "resolved": true,
+        "rMultiple": -1,
+        "liveR": 2.61,
         "gapped": false
       },
       {
@@ -63763,9 +63763,9 @@
         "qual": null,
         "shelfTouches": 5,
         "sizeMult": 1,
-        "resolved": false,
-        "rMultiple": null,
-        "liveR": -0.51,
+        "resolved": true,
+        "rMultiple": 0.405,
+        "liveR": -2.87,
         "gapped": false
       }
     ],
