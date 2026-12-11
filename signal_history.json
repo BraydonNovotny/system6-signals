@@ -64457,9 +64457,9 @@
         "qual": null,
         "shelfTouches": 6,
         "sizeMult": 1,
-        "resolved": false,
-        "rMultiple": null,
-        "liveR": -0.34,
+        "resolved": true,
+        "rMultiple": -0.103,
+        "liveR": -0.03,
         "gapped": false
       },
       {
@@ -64474,9 +64474,9 @@
         "qual": null,
         "shelfTouches": 5,
         "sizeMult": 1,
-        "resolved": false,
-        "rMultiple": null,
-        "liveR": 0.86,
+        "resolved": true,
+        "rMultiple": 0.49,
+        "liveR": 2.91,
         "gapped": false
       },
       {
@@ -64525,9 +64525,9 @@
         "qual": null,
         "shelfTouches": 5,
         "sizeMult": 1,
-        "resolved": false,
-        "rMultiple": null,
-        "liveR": -0.22,
+        "resolved": true,
+        "rMultiple": -0.311,
+        "liveR": 0.22,
         "gapped": false
       },
       {
@@ -64542,9 +64542,9 @@
         "qual": null,
         "shelfTouches": 5,
         "sizeMult": 1,
-        "resolved": false,
-        "rMultiple": null,
-        "liveR": -0.26,
+        "resolved": true,
+        "rMultiple": -0.054,
+        "liveR": -2.22,
         "gapped": false
       }
     ],
@@ -64720,5 +64720,104 @@
         "rejectReason": "max positions"
       }
     ]
+  },
+  "2026-12-11": {
+    "candidates": [
+      {
+        "symbol": "CMCSA",
+        "side": "long",
+        "qual": 1,
+        "entryPrice": 26.32,
+        "stopPrice": 26.1067,
+        "barTime": 1797001200,
+        "patternTier": "base_4h_reclaim",
+        "tf": "30m",
+        "source": "CORE",
+        "rVsAdr": 0.239,
+        "volSurge": 1.08,
+        "sizeMult": 1
+      },
+      {
+        "symbol": "CCL",
+        "side": "long",
+        "entryPrice": 29.287,
+        "stopPrice": 28.6567,
+        "barTime": 1797001200,
+        "patternTier": "shelf_long",
+        "tf": "30m",
+        "source": "CORE",
+        "qual": null,
+        "shelfTouches": 5,
+        "sizeMult": 1
+      },
+      {
+        "symbol": "CEG",
+        "side": "short",
+        "entryPrice": 233.464,
+        "stopPrice": 240.5,
+        "barTime": 1797001200,
+        "patternTier": "shelf_short",
+        "tf": "30m",
+        "source": "CORE",
+        "qual": null,
+        "shelfTouches": 5,
+        "sizeMult": 1
+      }
+    ],
+    "taken": [
+      {
+        "symbol": "CMCSA",
+        "side": "long",
+        "qual": 1,
+        "entryPrice": 26.32,
+        "stopPrice": 26.1067,
+        "barTime": 1797001200,
+        "patternTier": "base_4h_reclaim",
+        "tf": "30m",
+        "source": "CORE",
+        "rVsAdr": 0.239,
+        "volSurge": 1.08,
+        "sizeMult": 1,
+        "resolved": false,
+        "rMultiple": null,
+        "liveR": 1.59,
+        "gapped": false
+      },
+      {
+        "symbol": "CCL",
+        "side": "long",
+        "entryPrice": 29.287,
+        "stopPrice": 28.6567,
+        "barTime": 1797001200,
+        "patternTier": "shelf_long",
+        "tf": "30m",
+        "source": "CORE",
+        "qual": null,
+        "shelfTouches": 5,
+        "sizeMult": 1,
+        "resolved": false,
+        "rMultiple": null,
+        "liveR": 1.42,
+        "gapped": false
+      },
+      {
+        "symbol": "CEG",
+        "side": "short",
+        "entryPrice": 233.464,
+        "stopPrice": 240.5,
+        "barTime": 1797001200,
+        "patternTier": "shelf_short",
+        "tf": "30m",
+        "source": "CORE",
+        "qual": null,
+        "shelfTouches": 5,
+        "sizeMult": 1,
+        "resolved": false,
+        "rMultiple": null,
+        "liveR": 0.62,
+        "gapped": false
+      }
+    ],
+    "rejected": []
   }
 }
