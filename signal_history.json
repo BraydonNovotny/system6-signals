@@ -64778,9 +64778,9 @@
         "rVsAdr": 0.239,
         "volSurge": 1.08,
         "sizeMult": 1,
-        "resolved": false,
-        "rMultiple": null,
-        "liveR": 1.59,
+        "resolved": true,
+        "rMultiple": 0.258,
+        "liveR": -0.19,
         "gapped": false
       },
       {
@@ -64795,9 +64795,9 @@
         "qual": null,
         "shelfTouches": 5,
         "sizeMult": 1,
-        "resolved": false,
-        "rMultiple": null,
-        "liveR": 1.42,
+        "resolved": true,
+        "rMultiple": 0.29,
+        "liveR": -1.19,
         "gapped": false
       },
       {
@@ -64812,9 +64812,78 @@
         "qual": null,
         "shelfTouches": 5,
         "sizeMult": 1,
+        "resolved": true,
+        "rMultiple": 1.085,
+        "liveR": -0.51,
+        "gapped": false
+      }
+    ],
+    "rejected": []
+  },
+  "2026-12-14": {
+    "candidates": [
+      {
+        "symbol": "RTX",
+        "side": "long",
+        "qual": 1,
+        "entryPrice": 206.41,
+        "stopPrice": 205.4816,
+        "barTime": 1797264000,
+        "patternTier": "base_4h_reclaim",
+        "tf": "30m",
+        "source": "CORE",
+        "rVsAdr": 0.252,
+        "volSurge": 1.22,
+        "sizeMult": 1
+      },
+      {
+        "symbol": "FCX",
+        "side": "short",
+        "entryPrice": 50.938,
+        "stopPrice": 52.1815,
+        "barTime": 1797260400,
+        "patternTier": "shelf_short",
+        "tf": "30m",
+        "source": "CORE",
+        "qual": null,
+        "shelfTouches": 5,
+        "sizeMult": 1
+      }
+    ],
+    "taken": [
+      {
+        "symbol": "FCX",
+        "side": "short",
+        "entryPrice": 50.938,
+        "stopPrice": 52.1815,
+        "barTime": 1797260400,
+        "patternTier": "shelf_short",
+        "tf": "30m",
+        "source": "CORE",
+        "qual": null,
+        "shelfTouches": 5,
+        "sizeMult": 1,
         "resolved": false,
         "rMultiple": null,
-        "liveR": 0.62,
+        "liveR": 1.49,
+        "gapped": false
+      },
+      {
+        "symbol": "RTX",
+        "side": "long",
+        "qual": 1,
+        "entryPrice": 206.41,
+        "stopPrice": 205.4816,
+        "barTime": 1797264000,
+        "patternTier": "base_4h_reclaim",
+        "tf": "30m",
+        "source": "CORE",
+        "rVsAdr": 0.252,
+        "volSurge": 1.22,
+        "sizeMult": 1,
+        "resolved": true,
+        "rMultiple": -1,
+        "liveR": -1.39,
         "gapped": false
       }
     ],
