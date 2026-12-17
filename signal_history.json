@@ -65116,9 +65116,9 @@
         "rVsAdr": 0.341,
         "volSurge": 1.48,
         "sizeMult": 1,
-        "resolved": false,
-        "rMultiple": null,
-        "liveR": 0.74,
+        "resolved": true,
+        "rMultiple": 0.826,
+        "liveR": -0.03,
         "gapped": false
       },
       {
@@ -65133,9 +65133,9 @@
         "qual": null,
         "shelfTouches": 5,
         "sizeMult": 1,
-        "resolved": false,
-        "rMultiple": null,
-        "liveR": 1.11,
+        "resolved": true,
+        "rMultiple": 0.656,
+        "liveR": -0.91,
         "gapped": false
       },
       {
@@ -65150,9 +65150,9 @@
         "qual": null,
         "shelfTouches": 5,
         "sizeMult": 1,
-        "resolved": false,
-        "rMultiple": null,
-        "liveR": -0.02,
+        "resolved": true,
+        "rMultiple": 0.308,
+        "liveR": 2.4,
         "gapped": false
       },
       {
@@ -65167,9 +65167,9 @@
         "qual": null,
         "shelfTouches": 5,
         "sizeMult": 1,
-        "resolved": false,
-        "rMultiple": null,
-        "liveR": -0.15,
+        "resolved": true,
+        "rMultiple": 0.143,
+        "liveR": -0.26,
         "gapped": false
       },
       {
@@ -65184,9 +65184,9 @@
         "qual": null,
         "shelfTouches": 5,
         "sizeMult": 1,
-        "resolved": false,
-        "rMultiple": null,
-        "liveR": 0.97,
+        "resolved": true,
+        "rMultiple": 0.359,
+        "liveR": 0.67,
         "gapped": false
       },
       {
@@ -65201,9 +65201,9 @@
         "qual": null,
         "shelfTouches": 6,
         "sizeMult": 1,
-        "resolved": false,
-        "rMultiple": null,
-        "liveR": 2.05,
+        "resolved": true,
+        "rMultiple": 1.984,
+        "liveR": 2.03,
         "gapped": false
       },
       {
@@ -65218,9 +65218,9 @@
         "qual": null,
         "shelfTouches": 5,
         "sizeMult": 1,
-        "resolved": false,
-        "rMultiple": null,
-        "liveR": 0.21,
+        "resolved": true,
+        "rMultiple": -0.171,
+        "liveR": -2.85,
         "gapped": false
       },
       {
@@ -65235,9 +65235,9 @@
         "qual": null,
         "shelfTouches": 5,
         "sizeMult": 1,
-        "resolved": false,
-        "rMultiple": null,
-        "liveR": -0.44,
+        "resolved": true,
+        "rMultiple": -0.437,
+        "liveR": -0.77,
         "gapped": false
       },
       {
@@ -65252,9 +65252,9 @@
         "qual": null,
         "shelfTouches": 5,
         "sizeMult": 1,
-        "resolved": false,
-        "rMultiple": null,
-        "liveR": -0.12,
+        "resolved": true,
+        "rMultiple": -0.009,
+        "liveR": -2.04,
         "gapped": false
       },
       {
@@ -65269,9 +65269,9 @@
         "qual": null,
         "shelfTouches": 5,
         "sizeMult": 1,
-        "resolved": false,
-        "rMultiple": null,
-        "liveR": 1.25,
+        "resolved": true,
+        "rMultiple": 1.253,
+        "liveR": -1.6,
         "gapped": false
       }
     ],
@@ -65378,5 +65378,70 @@
         "rejectReason": "max positions (10) -- caught by post-hoc cap guard"
       }
     ]
+  },
+  "2026-12-17": {
+    "candidates": [
+      {
+        "symbol": "COHR",
+        "side": "long",
+        "qual": 2,
+        "entryPrice": 279.7461,
+        "stopPrice": 268,
+        "barTime": 1797521400,
+        "patternTier": "three_x_inside",
+        "tf": "1h",
+        "source": "CORE",
+        "sizeMult": 1
+      },
+      {
+        "symbol": "AAPL",
+        "side": "short",
+        "entryPrice": 326.54,
+        "stopPrice": 332.2544,
+        "barTime": 1797519600,
+        "patternTier": "shelf_short",
+        "tf": "30m",
+        "source": "CORE",
+        "qual": null,
+        "shelfTouches": 5,
+        "sizeMult": 1
+      }
+    ],
+    "taken": [
+      {
+        "symbol": "AAPL",
+        "side": "short",
+        "entryPrice": 326.54,
+        "stopPrice": 332.2544,
+        "barTime": 1797519600,
+        "patternTier": "shelf_short",
+        "tf": "30m",
+        "source": "CORE",
+        "qual": null,
+        "shelfTouches": 5,
+        "sizeMult": 1,
+        "resolved": false,
+        "rMultiple": null,
+        "liveR": -0.23,
+        "gapped": false
+      },
+      {
+        "symbol": "COHR",
+        "side": "long",
+        "qual": 2,
+        "entryPrice": 279.7461,
+        "stopPrice": 268,
+        "barTime": 1797521400,
+        "patternTier": "three_x_inside",
+        "tf": "1h",
+        "source": "CORE",
+        "sizeMult": 1,
+        "resolved": false,
+        "rMultiple": null,
+        "liveR": 0.17,
+        "gapped": false
+      }
+    ],
+    "rejected": []
   }
 }
