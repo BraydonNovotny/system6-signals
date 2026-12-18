@@ -65913,9 +65913,79 @@
         "qual": null,
         "shelfTouches": 5,
         "sizeMult": 1
+      },
+      {
+        "symbol": "CVNA",
+        "side": "long",
+        "qual": 1,
+        "entryPrice": 79.65,
+        "stopPrice": 77.54,
+        "barTime": 1797606000,
+        "patternTier": "base_4h_reclaim",
+        "tf": "30m",
+        "source": "CORE",
+        "rVsAdr": 0.735,
+        "volSurge": 0.98,
+        "sizeMult": 1
+      },
+      {
+        "symbol": "DD",
+        "side": "long",
+        "qual": 1,
+        "entryPrice": 154,
+        "stopPrice": 152.8964,
+        "barTime": 1797609600,
+        "patternTier": "base_4h_reclaim",
+        "tf": "30m",
+        "source": "CORE",
+        "rVsAdr": 0.166,
+        "volSurge": 0.95,
+        "sizeMult": 1
+      },
+      {
+        "symbol": "ABNB",
+        "side": "long",
+        "qual": 2,
+        "entryPrice": 185.525,
+        "stopPrice": 184.0886,
+        "barTime": 1797611400,
+        "patternTier": "three_x_inside",
+        "tf": "30m",
+        "source": "CORE",
+        "sizeMult": 1
+      },
+      {
+        "symbol": "QUBT",
+        "side": "long",
+        "qual": 2,
+        "entryPrice": 6.04,
+        "stopPrice": 5.9069,
+        "barTime": 1797618600,
+        "patternTier": "three_x_inside",
+        "tf": "1h",
+        "source": "CORE",
+        "sizeMult": 1
       }
     ],
     "taken": [
+      {
+        "symbol": "CVNA",
+        "side": "long",
+        "qual": 1,
+        "entryPrice": 79.65,
+        "stopPrice": 77.54,
+        "barTime": 1797606000,
+        "patternTier": "base_4h_reclaim",
+        "tf": "30m",
+        "source": "CORE",
+        "rVsAdr": 0.735,
+        "volSurge": 0.98,
+        "sizeMult": 1,
+        "resolved": false,
+        "rMultiple": null,
+        "liveR": 0.25,
+        "gapped": false
+      },
       {
         "symbol": "AA",
         "side": "short",
@@ -65928,9 +65998,9 @@
         "qual": null,
         "shelfTouches": 5,
         "sizeMult": 1,
-        "resolved": false,
-        "rMultiple": null,
-        "liveR": -0.93,
+        "resolved": true,
+        "rMultiple": -1,
+        "liveR": -1.12,
         "gapped": false
       },
       {
@@ -65964,7 +66034,7 @@
         "sizeMult": 1,
         "resolved": false,
         "rMultiple": null,
-        "liveR": 1.02,
+        "liveR": 1.07,
         "gapped": false
       },
       {
@@ -65981,7 +66051,7 @@
         "sizeMult": 1,
         "resolved": false,
         "rMultiple": null,
-        "liveR": 1.98,
+        "liveR": 2.9,
         "gapped": false
       },
       {
@@ -65998,7 +66068,7 @@
         "sizeMult": 1,
         "resolved": false,
         "rMultiple": null,
-        "liveR": 2.37,
+        "liveR": 1.57,
         "gapped": false
       },
       {
@@ -66015,7 +66085,7 @@
         "sizeMult": 1,
         "resolved": false,
         "rMultiple": null,
-        "liveR": 1.47,
+        "liveR": 1.15,
         "gapped": false
       },
       {
@@ -66032,7 +66102,57 @@
         "sizeMult": 1,
         "resolved": false,
         "rMultiple": null,
-        "liveR": 2.37,
+        "liveR": 1.58,
+        "gapped": false
+      },
+      {
+        "symbol": "DD",
+        "side": "long",
+        "qual": 1,
+        "entryPrice": 154,
+        "stopPrice": 152.8964,
+        "barTime": 1797609600,
+        "patternTier": "base_4h_reclaim",
+        "tf": "30m",
+        "source": "CORE",
+        "rVsAdr": 0.166,
+        "volSurge": 0.95,
+        "sizeMult": 1,
+        "resolved": false,
+        "rMultiple": null,
+        "liveR": 0.48,
+        "gapped": false
+      },
+      {
+        "symbol": "ABNB",
+        "side": "long",
+        "qual": 2,
+        "entryPrice": 185.525,
+        "stopPrice": 184.0886,
+        "barTime": 1797611400,
+        "patternTier": "three_x_inside",
+        "tf": "30m",
+        "source": "CORE",
+        "sizeMult": 1,
+        "resolved": true,
+        "rMultiple": -1,
+        "liveR": -1.12,
+        "gapped": false
+      },
+      {
+        "symbol": "QUBT",
+        "side": "long",
+        "qual": 2,
+        "entryPrice": 6.04,
+        "stopPrice": 5.9069,
+        "barTime": 1797618600,
+        "patternTier": "three_x_inside",
+        "tf": "1h",
+        "source": "CORE",
+        "sizeMult": 1,
+        "resolved": false,
+        "rMultiple": null,
+        "liveR": 1.16,
         "gapped": false
       }
     ],
