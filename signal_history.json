@@ -66925,9 +66925,9 @@
         "qual": null,
         "shelfTouches": 5,
         "sizeMult": 1,
-        "resolved": false,
-        "rMultiple": null,
-        "liveR": 1.4,
+        "resolved": true,
+        "rMultiple": 1.402,
+        "liveR": 1.43,
         "gapped": false
       },
       {
@@ -66942,9 +66942,9 @@
         "qual": null,
         "shelfTouches": 5,
         "sizeMult": 1,
-        "resolved": false,
-        "rMultiple": null,
-        "liveR": 0.1,
+        "resolved": true,
+        "rMultiple": 0.105,
+        "liveR": 0.28,
         "gapped": false
       },
       {
@@ -66959,9 +66959,9 @@
         "qual": null,
         "shelfTouches": 6,
         "sizeMult": 1,
-        "resolved": false,
-        "rMultiple": null,
-        "liveR": 1.26,
+        "resolved": true,
+        "rMultiple": 1.265,
+        "liveR": 1.76,
         "gapped": false
       },
       {
@@ -66976,9 +66976,9 @@
         "qual": null,
         "shelfTouches": 6,
         "sizeMult": 1,
-        "resolved": false,
-        "rMultiple": null,
-        "liveR": 1.83,
+        "resolved": true,
+        "rMultiple": 1.828,
+        "liveR": 2.11,
         "gapped": false
       },
       {
@@ -66993,9 +66993,9 @@
         "qual": null,
         "shelfTouches": 6,
         "sizeMult": 1,
-        "resolved": false,
-        "rMultiple": null,
-        "liveR": 0.11,
+        "resolved": true,
+        "rMultiple": 0.11,
+        "liveR": 0,
         "gapped": false
       },
       {
@@ -67010,9 +67010,9 @@
         "qual": null,
         "shelfTouches": 5,
         "sizeMult": 1,
-        "resolved": false,
-        "rMultiple": null,
-        "liveR": 0.1,
+        "resolved": true,
+        "rMultiple": 0.105,
+        "liveR": 0.28,
         "gapped": false
       },
       {
@@ -67027,9 +67027,9 @@
         "qual": null,
         "shelfTouches": 5,
         "sizeMult": 1,
-        "resolved": false,
-        "rMultiple": null,
-        "liveR": -0.09,
+        "resolved": true,
+        "rMultiple": -0.09,
+        "liveR": -0.36,
         "gapped": false
       },
       {
@@ -67044,9 +67044,9 @@
         "qual": null,
         "shelfTouches": 6,
         "sizeMult": 1,
-        "resolved": false,
-        "rMultiple": null,
-        "liveR": -0.3,
+        "resolved": true,
+        "rMultiple": -0.298,
+        "liveR": -0.51,
         "gapped": false
       }
     ],
@@ -67078,6 +67078,192 @@
         "source": "CORE",
         "rVsAdr": 0.242,
         "volSurge": 0.97,
+        "sizeMult": 1,
+        "rejectReason": "max positions"
+      }
+    ]
+  },
+  "2026-12-23": {
+    "candidates": [
+      {
+        "symbol": "ON",
+        "side": "long",
+        "qual": 1,
+        "entryPrice": 68.25,
+        "stopPrice": 66.96,
+        "barTime": 1798038000,
+        "patternTier": "base_4h_reclaim",
+        "tf": "30m",
+        "source": "CORE",
+        "rVsAdr": 0.461,
+        "volSurge": 1.03,
+        "sizeMult": 1
+      },
+      {
+        "symbol": "U",
+        "side": "long",
+        "qual": 1,
+        "entryPrice": 52.38,
+        "stopPrice": 50.945,
+        "barTime": 1798041600,
+        "patternTier": "base_4h_reclaim",
+        "tf": "30m",
+        "source": "CORE",
+        "rVsAdr": 0.49,
+        "volSurge": 0.9,
+        "sizeMult": 1
+      },
+      {
+        "symbol": "AAPL",
+        "side": "short",
+        "entryPrice": 341.2007,
+        "stopPrice": 347.1717,
+        "barTime": 1798038000,
+        "patternTier": "shelf_short",
+        "tf": "30m",
+        "source": "CORE",
+        "qual": null,
+        "shelfTouches": 7,
+        "sizeMult": 1
+      },
+      {
+        "symbol": "CVX",
+        "side": "short",
+        "entryPrice": 207.9864,
+        "stopPrice": 211.6262,
+        "barTime": 1798038000,
+        "patternTier": "shelf_short",
+        "tf": "30m",
+        "source": "CORE",
+        "qual": null,
+        "shelfTouches": 7,
+        "sizeMult": 1
+      },
+      {
+        "symbol": "DIS",
+        "side": "long",
+        "entryPrice": 132.0779,
+        "stopPrice": 129.7665,
+        "barTime": 1798038000,
+        "patternTier": "shelf_long",
+        "tf": "30m",
+        "source": "CORE",
+        "qual": null,
+        "shelfTouches": 7,
+        "sizeMult": 1
+      },
+      {
+        "symbol": "PCG",
+        "side": "long",
+        "entryPrice": 14.77,
+        "stopPrice": 14.4875,
+        "barTime": 1798038000,
+        "patternTier": "shelf_long",
+        "tf": "30m",
+        "source": "CORE",
+        "qual": null,
+        "shelfTouches": 6,
+        "sizeMult": 1
+      }
+    ],
+    "taken": [
+      {
+        "symbol": "AAPL",
+        "side": "short",
+        "entryPrice": 341.2007,
+        "stopPrice": 347.1717,
+        "barTime": 1798038000,
+        "patternTier": "shelf_short",
+        "tf": "30m",
+        "source": "CORE",
+        "qual": null,
+        "shelfTouches": 7,
+        "sizeMult": 1,
+        "resolved": false,
+        "rMultiple": null,
+        "liveR": -0.01,
+        "gapped": false
+      },
+      {
+        "symbol": "CVX",
+        "side": "short",
+        "entryPrice": 207.9864,
+        "stopPrice": 211.6262,
+        "barTime": 1798038000,
+        "patternTier": "shelf_short",
+        "tf": "30m",
+        "source": "CORE",
+        "qual": null,
+        "shelfTouches": 7,
+        "sizeMult": 1,
+        "resolved": false,
+        "rMultiple": null,
+        "liveR": -0.27,
+        "gapped": false
+      },
+      {
+        "symbol": "DIS",
+        "side": "long",
+        "entryPrice": 132.0779,
+        "stopPrice": 129.7665,
+        "barTime": 1798038000,
+        "patternTier": "shelf_long",
+        "tf": "30m",
+        "source": "CORE",
+        "qual": null,
+        "shelfTouches": 7,
+        "sizeMult": 1,
+        "resolved": false,
+        "rMultiple": null,
+        "liveR": 1.22,
+        "gapped": false
+      },
+      {
+        "symbol": "PCG",
+        "side": "long",
+        "entryPrice": 14.77,
+        "stopPrice": 14.4875,
+        "barTime": 1798038000,
+        "patternTier": "shelf_long",
+        "tf": "30m",
+        "source": "CORE",
+        "qual": null,
+        "shelfTouches": 6,
+        "sizeMult": 1,
+        "resolved": false,
+        "rMultiple": null,
+        "liveR": -0.06,
+        "gapped": false
+      }
+    ],
+    "rejected": [
+      {
+        "symbol": "ON",
+        "side": "long",
+        "qual": 1,
+        "entryPrice": 68.25,
+        "stopPrice": 66.96,
+        "barTime": 1798038000,
+        "patternTier": "base_4h_reclaim",
+        "tf": "30m",
+        "source": "CORE",
+        "rVsAdr": 0.461,
+        "volSurge": 1.03,
+        "sizeMult": 1,
+        "rejectReason": "max positions"
+      },
+      {
+        "symbol": "U",
+        "side": "long",
+        "qual": 1,
+        "entryPrice": 52.38,
+        "stopPrice": 50.945,
+        "barTime": 1798041600,
+        "patternTier": "base_4h_reclaim",
+        "tf": "30m",
+        "source": "CORE",
+        "rVsAdr": 0.49,
+        "volSurge": 0.9,
         "sizeMult": 1,
         "rejectReason": "max positions"
       }
