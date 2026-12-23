@@ -67181,7 +67181,7 @@
         "sizeMult": 1,
         "resolved": false,
         "rMultiple": null,
-        "liveR": -0.01,
+        "liveR": -0.19,
         "gapped": false
       },
       {
@@ -67198,7 +67198,7 @@
         "sizeMult": 1,
         "resolved": false,
         "rMultiple": null,
-        "liveR": -0.27,
+        "liveR": -0.14,
         "gapped": false
       },
       {
@@ -67215,7 +67215,7 @@
         "sizeMult": 1,
         "resolved": false,
         "rMultiple": null,
-        "liveR": 1.22,
+        "liveR": 1.24,
         "gapped": false
       },
       {
@@ -67232,7 +67232,7 @@
         "sizeMult": 1,
         "resolved": false,
         "rMultiple": null,
-        "liveR": -0.06,
+        "liveR": 0.05,
         "gapped": false
       }
     ],
