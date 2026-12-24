@@ -67179,9 +67179,9 @@
         "qual": null,
         "shelfTouches": 7,
         "sizeMult": 1,
-        "resolved": false,
-        "rMultiple": null,
-        "liveR": -0.19,
+        "resolved": true,
+        "rMultiple": -0.191,
+        "liveR": -0.57,
         "gapped": false
       },
       {
@@ -67196,9 +67196,9 @@
         "qual": null,
         "shelfTouches": 7,
         "sizeMult": 1,
-        "resolved": false,
-        "rMultiple": null,
-        "liveR": -0.14,
+        "resolved": true,
+        "rMultiple": -0.144,
+        "liveR": -0.63,
         "gapped": false
       },
       {
@@ -67213,9 +67213,9 @@
         "qual": null,
         "shelfTouches": 7,
         "sizeMult": 1,
-        "resolved": false,
-        "rMultiple": null,
-        "liveR": 1.24,
+        "resolved": true,
+        "rMultiple": 1.238,
+        "liveR": 1.8,
         "gapped": false
       },
       {
@@ -67230,9 +67230,9 @@
         "qual": null,
         "shelfTouches": 6,
         "sizeMult": 1,
-        "resolved": false,
-        "rMultiple": null,
-        "liveR": 0.05,
+        "resolved": true,
+        "rMultiple": 0.053,
+        "liveR": 0.55,
         "gapped": false
       }
     ],
@@ -67268,5 +67268,164 @@
         "rejectReason": "max positions"
       }
     ]
+  },
+  "2026-12-24": {
+    "candidates": [
+      {
+        "symbol": "MP",
+        "side": "long",
+        "qual": 1,
+        "entryPrice": 38.76,
+        "stopPrice": 36.8019,
+        "barTime": 1798124400,
+        "patternTier": "base_4h_reclaim",
+        "tf": "30m",
+        "source": "CORE",
+        "rVsAdr": 0.689,
+        "volSurge": 2.47,
+        "sizeMult": 1
+      },
+      {
+        "symbol": "CRWD",
+        "side": "long",
+        "entryPrice": 257.082,
+        "stopPrice": 248.9793,
+        "barTime": 1798124400,
+        "patternTier": "shelf_long",
+        "tf": "30m",
+        "source": "CORE",
+        "qual": null,
+        "shelfTouches": 5,
+        "sizeMult": 1
+      },
+      {
+        "symbol": "META",
+        "side": "short",
+        "entryPrice": 729.5583,
+        "stopPrice": 744.64,
+        "barTime": 1798124400,
+        "patternTier": "shelf_short",
+        "tf": "30m",
+        "source": "CORE",
+        "qual": null,
+        "shelfTouches": 6,
+        "sizeMult": 1
+      },
+      {
+        "symbol": "META",
+        "side": "long",
+        "entryPrice": 731.4683,
+        "stopPrice": 716.6485,
+        "barTime": 1798124400,
+        "patternTier": "shelf_long",
+        "tf": "30m",
+        "source": "CORE",
+        "qual": null,
+        "shelfTouches": 6,
+        "sizeMult": 1
+      },
+      {
+        "symbol": "SHOP",
+        "side": "long",
+        "entryPrice": 178.3085,
+        "stopPrice": 172.8403,
+        "barTime": 1798124400,
+        "patternTier": "shelf_long",
+        "tf": "30m",
+        "source": "CORE",
+        "qual": null,
+        "shelfTouches": 5,
+        "sizeMult": 1
+      }
+    ],
+    "taken": [
+      {
+        "symbol": "MP",
+        "side": "long",
+        "qual": 1,
+        "entryPrice": 38.76,
+        "stopPrice": 36.8019,
+        "barTime": 1798124400,
+        "patternTier": "base_4h_reclaim",
+        "tf": "30m",
+        "source": "CORE",
+        "rVsAdr": 0.689,
+        "volSurge": 2.47,
+        "sizeMult": 1,
+        "resolved": false,
+        "rMultiple": null,
+        "liveR": 0.46,
+        "gapped": false
+      },
+      {
+        "symbol": "CRWD",
+        "side": "long",
+        "entryPrice": 257.082,
+        "stopPrice": 248.9793,
+        "barTime": 1798124400,
+        "patternTier": "shelf_long",
+        "tf": "30m",
+        "source": "CORE",
+        "qual": null,
+        "shelfTouches": 5,
+        "sizeMult": 1,
+        "resolved": false,
+        "rMultiple": null,
+        "liveR": 0.56,
+        "gapped": false
+      },
+      {
+        "symbol": "META",
+        "side": "long",
+        "entryPrice": 731.4683,
+        "stopPrice": 716.6485,
+        "barTime": 1798124400,
+        "patternTier": "shelf_long",
+        "tf": "30m",
+        "source": "CORE",
+        "qual": null,
+        "shelfTouches": 6,
+        "sizeMult": 1,
+        "resolved": false,
+        "rMultiple": null,
+        "liveR": 0.47,
+        "gapped": false
+      },
+      {
+        "symbol": "META",
+        "side": "short",
+        "entryPrice": 729.5583,
+        "stopPrice": 744.64,
+        "barTime": 1798124400,
+        "patternTier": "shelf_short",
+        "tf": "30m",
+        "source": "CORE",
+        "qual": null,
+        "shelfTouches": 6,
+        "sizeMult": 1,
+        "resolved": false,
+        "rMultiple": null,
+        "liveR": -0.59,
+        "gapped": false
+      },
+      {
+        "symbol": "SHOP",
+        "side": "long",
+        "entryPrice": 178.3085,
+        "stopPrice": 172.8403,
+        "barTime": 1798124400,
+        "patternTier": "shelf_long",
+        "tf": "30m",
+        "source": "CORE",
+        "qual": null,
+        "shelfTouches": 5,
+        "sizeMult": 1,
+        "resolved": false,
+        "rMultiple": null,
+        "liveR": 0.68,
+        "gapped": false
+      }
+    ],
+    "rejected": []
   }
 }
