@@ -67336,6 +67336,84 @@
         "qual": null,
         "shelfTouches": 5,
         "sizeMult": 1
+      },
+      {
+        "symbol": "HPE",
+        "side": "long",
+        "entryPrice": 50.018,
+        "stopPrice": 48.5908,
+        "barTime": 1798126200,
+        "patternTier": "shelf_long",
+        "tf": "30m",
+        "source": "CORE",
+        "qual": null,
+        "shelfTouches": 5,
+        "sizeMult": 1
+      },
+      {
+        "symbol": "AAPL",
+        "side": "long",
+        "entryPrice": 342.8616,
+        "stopPrice": 336.8615,
+        "barTime": 1798129800,
+        "patternTier": "shelf_long",
+        "tf": "30m",
+        "source": "CORE",
+        "qual": null,
+        "shelfTouches": 5,
+        "sizeMult": 1
+      },
+      {
+        "symbol": "MRVL",
+        "side": "short",
+        "entryPrice": 161.9363,
+        "stopPrice": 167.1257,
+        "barTime": 1798135200,
+        "patternTier": "shelf_short",
+        "tf": "30m",
+        "source": "CORE",
+        "qual": null,
+        "shelfTouches": 5,
+        "sizeMult": 1
+      },
+      {
+        "symbol": "NXPI",
+        "side": "short",
+        "entryPrice": 268.4795,
+        "stopPrice": 275.6299,
+        "barTime": 1798135200,
+        "patternTier": "shelf_short",
+        "tf": "30m",
+        "source": "CORE",
+        "qual": null,
+        "shelfTouches": 5,
+        "sizeMult": 1
+      },
+      {
+        "symbol": "PYPL",
+        "side": "long",
+        "entryPrice": 57.3833,
+        "stopPrice": 56.27,
+        "barTime": 1798135200,
+        "patternTier": "shelf_long",
+        "tf": "30m",
+        "source": "CORE",
+        "qual": null,
+        "shelfTouches": 6,
+        "sizeMult": 1
+      },
+      {
+        "symbol": "SBUX",
+        "side": "long",
+        "entryPrice": 106.389,
+        "stopPrice": 104.5272,
+        "barTime": 1798135200,
+        "patternTier": "shelf_long",
+        "tf": "30m",
+        "source": "CORE",
+        "qual": null,
+        "shelfTouches": 5,
+        "sizeMult": 1
       }
     ],
     "taken": [
@@ -67354,7 +67432,7 @@
         "sizeMult": 1,
         "resolved": false,
         "rMultiple": null,
-        "liveR": 0.46,
+        "liveR": 2.6,
         "gapped": false
       },
       {
@@ -67371,7 +67449,7 @@
         "sizeMult": 1,
         "resolved": false,
         "rMultiple": null,
-        "liveR": 0.56,
+        "liveR": 0.29,
         "gapped": false
       },
       {
@@ -67388,7 +67466,7 @@
         "sizeMult": 1,
         "resolved": false,
         "rMultiple": null,
-        "liveR": 0.47,
+        "liveR": 0.3,
         "gapped": false
       },
       {
@@ -67405,7 +67483,7 @@
         "sizeMult": 1,
         "resolved": false,
         "rMultiple": null,
-        "liveR": -0.59,
+        "liveR": -0.42,
         "gapped": false
       },
       {
@@ -67422,10 +67500,114 @@
         "sizeMult": 1,
         "resolved": false,
         "rMultiple": null,
-        "liveR": 0.68,
+        "liveR": 0.14,
+        "gapped": false
+      },
+      {
+        "symbol": "HPE",
+        "side": "long",
+        "entryPrice": 50.018,
+        "stopPrice": 48.5908,
+        "barTime": 1798126200,
+        "patternTier": "shelf_long",
+        "tf": "30m",
+        "source": "CORE",
+        "qual": null,
+        "shelfTouches": 5,
+        "sizeMult": 1,
+        "resolved": false,
+        "rMultiple": null,
+        "liveR": 0.48,
+        "gapped": false
+      },
+      {
+        "symbol": "AAPL",
+        "side": "long",
+        "entryPrice": 342.8616,
+        "stopPrice": 336.8615,
+        "barTime": 1798129800,
+        "patternTier": "shelf_long",
+        "tf": "30m",
+        "source": "CORE",
+        "qual": null,
+        "shelfTouches": 5,
+        "sizeMult": 1,
+        "resolved": false,
+        "rMultiple": null,
+        "liveR": 0.38,
+        "gapped": false
+      },
+      {
+        "symbol": "MRVL",
+        "side": "short",
+        "entryPrice": 161.9363,
+        "stopPrice": 167.1257,
+        "barTime": 1798135200,
+        "patternTier": "shelf_short",
+        "tf": "30m",
+        "source": "CORE",
+        "qual": null,
+        "shelfTouches": 5,
+        "sizeMult": 1,
+        "resolved": false,
+        "rMultiple": null,
+        "liveR": 0.39,
+        "gapped": false
+      },
+      {
+        "symbol": "NXPI",
+        "side": "short",
+        "entryPrice": 268.4795,
+        "stopPrice": 275.6299,
+        "barTime": 1798135200,
+        "patternTier": "shelf_short",
+        "tf": "30m",
+        "source": "CORE",
+        "qual": null,
+        "shelfTouches": 5,
+        "sizeMult": 1,
+        "resolved": false,
+        "rMultiple": null,
+        "liveR": 0.32,
+        "gapped": false
+      },
+      {
+        "symbol": "PYPL",
+        "side": "long",
+        "entryPrice": 57.3833,
+        "stopPrice": 56.27,
+        "barTime": 1798135200,
+        "patternTier": "shelf_long",
+        "tf": "30m",
+        "source": "CORE",
+        "qual": null,
+        "shelfTouches": 6,
+        "sizeMult": 1,
+        "resolved": false,
+        "rMultiple": null,
+        "liveR": -0.12,
         "gapped": false
       }
     ],
-    "rejected": []
+    "rejected": [
+      {
+        "symbol": "SBUX",
+        "side": "long",
+        "entryPrice": 106.389,
+        "stopPrice": 104.5272,
+        "barTime": 1798135200,
+        "patternTier": "shelf_long",
+        "tf": "30m",
+        "source": "CORE",
+        "qual": null,
+        "shelfTouches": 5,
+        "sizeMult": 1,
+        "resolved": false,
+        "rMultiple": null,
+        "liveR": -0.02,
+        "gapped": false,
+        "rejectReason": "max positions (10) -- caught by post-hoc cap guard"
+      }
+    ]
   }
 }
