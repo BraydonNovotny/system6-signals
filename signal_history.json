@@ -67609,5 +67609,10 @@
         "rejectReason": "max positions (10) -- caught by post-hoc cap guard"
       }
     ]
+  },
+  "2026-12-25": {
+    "candidates": [],
+    "taken": [],
+    "rejected": []
   }
 }
