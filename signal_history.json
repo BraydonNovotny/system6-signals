@@ -67923,9 +67923,9 @@
         "rVsAdr": 0.45,
         "volSurge": 1.22,
         "sizeMult": 1,
-        "resolved": false,
-        "rMultiple": null,
-        "liveR": -0.75,
+        "resolved": true,
+        "rMultiple": -0.541,
+        "liveR": -1.07,
         "gapped": false
       },
       {
@@ -67941,9 +67941,9 @@
         "rVsAdr": 0.544,
         "volSurge": 0.95,
         "sizeMult": 1,
-        "resolved": false,
-        "rMultiple": null,
-        "liveR": -0.14,
+        "resolved": true,
+        "rMultiple": 0.303,
+        "liveR": 0.02,
         "gapped": false
       },
       {
@@ -67959,8 +67959,8 @@
         "rVsAdr": 0.336,
         "volSurge": 0.74,
         "sizeMult": 1,
-        "resolved": false,
-        "rMultiple": null,
+        "resolved": true,
+        "rMultiple": -0.279,
         "liveR": 0.07,
         "gapped": false
       },
@@ -67976,9 +67976,9 @@
         "qual": null,
         "shelfTouches": 5,
         "sizeMult": 1,
-        "resolved": false,
-        "rMultiple": null,
-        "liveR": 0.84,
+        "resolved": true,
+        "rMultiple": 0.816,
+        "liveR": 2.05,
         "gapped": false
       },
       {
@@ -67993,9 +67993,9 @@
         "qual": null,
         "shelfTouches": 6,
         "sizeMult": 1,
-        "resolved": false,
-        "rMultiple": null,
-        "liveR": 0.47,
+        "resolved": true,
+        "rMultiple": 0.323,
+        "liveR": -0.08,
         "gapped": false
       },
       {
@@ -68010,9 +68010,9 @@
         "qual": null,
         "shelfTouches": 5,
         "sizeMult": 1,
-        "resolved": false,
-        "rMultiple": null,
-        "liveR": 0.55,
+        "resolved": true,
+        "rMultiple": 0.535,
+        "liveR": 2.34,
         "gapped": false
       },
       {
@@ -68045,9 +68045,9 @@
         "qual": null,
         "shelfTouches": 6,
         "sizeMult": 1,
-        "resolved": false,
-        "rMultiple": null,
-        "liveR": 0.87,
+        "resolved": true,
+        "rMultiple": 0.947,
+        "liveR": 0.71,
         "gapped": false
       },
       {
@@ -68062,9 +68062,9 @@
         "qual": null,
         "shelfTouches": 8,
         "sizeMult": 1,
-        "resolved": false,
-        "rMultiple": null,
-        "liveR": 0.04,
+        "resolved": true,
+        "rMultiple": -0.011,
+        "liveR": 0.14,
         "gapped": false
       },
       {
@@ -68079,9 +68079,9 @@
         "qual": null,
         "shelfTouches": 5,
         "sizeMult": 1,
-        "resolved": false,
-        "rMultiple": null,
-        "liveR": 0.13,
+        "resolved": true,
+        "rMultiple": -0.048,
+        "liveR": 0.02,
         "gapped": false
       },
       {
@@ -68096,9 +68096,9 @@
         "qual": null,
         "shelfTouches": 5,
         "sizeMult": 1,
-        "resolved": false,
-        "rMultiple": null,
-        "liveR": 0.28,
+        "resolved": true,
+        "rMultiple": 0.34,
+        "liveR": 0.12,
         "gapped": false
       }
     ],
@@ -68279,5 +68279,10 @@
         "rejectReason": "max positions (10) -- caught by post-hoc cap guard"
       }
     ]
+  },
+  "2026-12-30": {
+    "candidates": [],
+    "taken": [],
+    "rejected": []
   }
 }
